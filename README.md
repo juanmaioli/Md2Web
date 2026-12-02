@@ -1,4 +1,4 @@
-# 📚 Md2Web
+# 📚 Md2Web ![Versión](https://img.shields.io/badge/versi%C3%B3n-1.8.2-blue)
 
 ¡Bienvenido a **Md2Web**! La plataforma definitiva para transformar tus notas de Obsidian en una experiencia web inmersiva, elegante y accesible.
 
@@ -92,6 +92,12 @@ docker compose up -d --build
 
 ### 3. Acceso Seguro
 Accedé mediante **HTTPS** y **WSS** (WebSockets Seguros) en: [https://drawers.docker:8050](https://drawers.docker:8050)
+
+### 4. Imagen precompilada (GHCR)
+También podés descargar la imagen directamente desde GitHub Container Registry:
+```bash
+docker pull ghcr.io/juanmaioli/md2web:latest
+```
 
 ---
 
